@@ -25,7 +25,7 @@
 <!--START_SECTION:metrics-->
 ![Proyectos privados](https://img.shields.io/badge/Proyectos%20privados-95-6B7280?style=for-the-badge)
 &nbsp;
-![Tecnologías en producción](https://img.shields.io/badge/Tecnolog%C3%ADas%20en%20producci%C3%B3n-21%2B-B42116?style=for-the-badge)
+![Tecnologías en producción](https://img.shields.io/badge/Tecnolog%C3%ADas%20en%20producci%C3%B3n-20%2B-B42116?style=for-the-badge)
 &nbsp;
 ![Stack líder](https://img.shields.io/badge/Stack%20l%C3%ADder-TypeScript-16a34a?style=for-the-badge)
 &nbsp;
@@ -132,12 +132,12 @@ deploy("production") // → ✓ success
 
 <!--START_SECTION:langs-->
 ```text
-TypeScript  ███████░░░░░░░░░░░░░░░   30.7%
-JavaScript  ████░░░░░░░░░░░░░░░░░░   17.4%
-Astro       ███░░░░░░░░░░░░░░░░░░░   15.9%
-PHP         ██░░░░░░░░░░░░░░░░░░░░   10.3%
+TypeScript  ███████░░░░░░░░░░░░░░░   31.0%
+JavaScript  ████░░░░░░░░░░░░░░░░░░   16.7%
+Astro       ████░░░░░░░░░░░░░░░░░░   16.0%
+PHP         ██░░░░░░░░░░░░░░░░░░░░   10.4%
 CSS         █░░░░░░░░░░░░░░░░░░░░░    6.4%
-Python      █░░░░░░░░░░░░░░░░░░░░░    5.4%
+Python      █░░░░░░░░░░░░░░░░░░░░░    5.5%
 HTML        █░░░░░░░░░░░░░░░░░░░░░    5.1%
 Swift       █░░░░░░░░░░░░░░░░░░░░░    2.5%
 ```
